@@ -36,7 +36,10 @@ format:
 <p>This portfolio uses a dedicated GA4 web stream. With permission, the site records a page view and tracks sections as they enter the central part of the screen. Each section counts once per page load.</p>
 <section><aside><h3>Project views</h3><b>project_open</b> records the first exposure to Digital Marketing or Marketing Analytics. The section_name parameter distinguishes the two.</aside><aside><h3>Résumé views</h3><b>resume_view</b> records exposure to the résumé. A quick scroll can trigger it, so the event alone cannot establish that someone read it.</aside></section>
 <p>My first 28-day report will compare mobile and desktop sessions. For each device, I will divide sessions with a project view followed by a résumé view by all sessions with a project view. I will exclude setup tests and report counts alongside rates. A lower mobile rate would prompt a test of a résumé link beneath each project.</p>
-<p><strong>Baseline pending.</strong> No audience estimate is available yet. Visitors who decline analytics are outside this sample.</p>
+<h3>Live tracking check · December 11, 2026</h3>
+<p>In a 30-minute GA4 Realtime snapshot, one controlled test visit produced the following events on this site.</p>
+<table><tr><th>Event</th><th>Count</th><th>Interpretation</th></tr><tr><td>portfolio_test</td><td>1</td><td>Setup marker</td></tr><tr><td>page_view</td><td>1</td><td>One page load</td></tr><tr><td>project_open</td><td>2</td><td>Two project sections entered view</td></tr><tr><td>resume_view</td><td>1</td><td>Résumé entered view</td></tr></table>
+<p>One page view captured several section visits. Page views alone would miss that movement. The test verifies data collection only. I exclude sessions containing portfolio_test from audience analysis. A visitor baseline is still pending, and visitors who decline analytics are outside the sample.</p>
 <h3>Separate case study · GA4 ecommerce sample</h3><h2>What changed when traffic fell?</h2>
 <p>Google’s obfuscated GA4 ecommerce sample · December 1–2, 2020 · First two complete rows from my December BigQuery output. This example uses an ecommerce site. First-party visitor data for this portfolio were unavailable.</p>
 <table><tr><th>Day</th><th>Users</th><th>Buyers</th><th>Order IDs</th><th>Buyer rate</th></tr>
