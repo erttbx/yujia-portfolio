@@ -1,0 +1,60 @@
+---
+format:
+  revealjs:
+    theme: [default, theme.scss]
+    embed-resources: true
+    transition: fade
+    slide-number: true
+    center: true
+---
+
+## Where should a credit union start?
+
+**CASE 31   /   MEMBER EXPERIENCE**
+
+Would faster service improve members’ overall ratings?
+
+Yujia Luo · Marketing Analytics
+
+## From records to ratings
+
+**103 complete responses** · Maximum likelihood estimation in R
+
+I aligned the overall rating so higher scores mean a better evaluation. I included borrowing experience and residence as controls.
+
+## One score hides differences
+
+The four operations items did not hold together well as a single measure.
+
+**My next step** was to examine each item separately. This makes the result easier for a branch manager to act on.
+
+## Promptness stood out
+
+**+0.165** rating points per additional point on promptness, holding the other predictors fixed.
+
+95% confidence interval for the slope · 0.020 to 0.310
+
+The standardized coefficient was **0.203**.
+
+## How strong is the evidence?
+
+The promptness test gave **p = 0.025**.
+
+Across four exploratory tests, a stricter benchmark is 0.05 / 4 = **0.0125**. Promptness misses that cutoff.
+
+## Pilot a shorter wait
+
+Randomly assign comparable service windows to usual staffing or added coverage.
+
+Track wait time and the same overall rating. Monitor errors so faster service does not come at the expense of accuracy.
+
+## How I styled this deck
+
+Quarto compiles my SCSS into a RevealJS theme. I use rust for key estimates and teal for headings.
+
+```scss
+$presentation-heading-color: #14675e;
+.reveal strong { color: #a14323; }
+```
+
+A fade transition keeps the focus on each new decision.

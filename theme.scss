@@ -1,0 +1,9 @@
+/*-- scss:defaults --*/
+$body-bg: #fcfaf5;
+$body-color: #153747;
+$presentation-heading-color: #14675e;
+$presentation-font-size-root: 37px;
+/*-- scss:rules --*/
+.reveal h2 {border-top: 8px solid #cb704c; padding-top: 24px; font-family: Georgia, serif;}
+.reveal strong {color: #a14323;}
+.reveal p {line-height:1.45;}
