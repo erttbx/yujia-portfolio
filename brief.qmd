@@ -50,11 +50,11 @@ Track wait time and the same overall rating. Monitor errors so faster service do
 
 ## How I styled this deck
 
-Quarto compiles my SCSS into a RevealJS theme. I use rust for key estimates and teal for headings.
+Quarto compiles my SCSS into a RevealJS theme. I use rose pink for key estimates and deep berry for headings.
 
 ```scss
-$presentation-heading-color: #14675e;
-.reveal strong { color: #a14323; }
+$presentation-heading-color: #742043;
+.reveal strong { color: #ae285d; }
 ```
 
 A fade transition keeps the focus on each new decision.
